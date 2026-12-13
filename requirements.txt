@@ -1,4 +1,4 @@
-Django==5.2.18
+Django==5.2.20
 asgiref==3.13.0
 argon2-cffi==25.1.0
 argon2-cffi-bindings==26.1.0

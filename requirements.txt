@@ -4,6 +4,6 @@ argon2-cffi==25.1.0
 argon2-cffi-bindings==26.1.0
 cffi==2.1.1
 pycparser==3.12
-sqlparse==0.6.0
+sqlparse==0.6.1
 waitress==3.0.2
 whitenoise==6.12.0
